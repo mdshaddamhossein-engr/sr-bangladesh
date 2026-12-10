@@ -126,10 +126,9 @@
   const developerCard = document.querySelector(".developer-card");
   const developerClose = document.querySelector(".developer-close");
   let profilePinned = false;
-  let hoverDismissed = false;
   function syncDeveloperCard() {
     if (!brandCluster || !developerStar || !developerModal || !developerCard) return;
-    const visible = profilePinned || (brandCluster.matches(":hover") && !hoverDismissed);
+    const visible = profilePinned;
     brandCluster.classList.toggle("is-open", visible);
     developerStar.setAttribute("aria-expanded", String(visible));
     developerModal.setAttribute("aria-hidden", String(!visible));
@@ -138,35 +137,23 @@
   developerStar?.addEventListener("click", event => {
     event.stopPropagation();
     profilePinned = !profilePinned;
-    hoverDismissed = !profilePinned;
     syncDeveloperCard();
     if (profilePinned) developerClose?.focus();
-  });
-  brandCluster?.addEventListener("mouseenter", () => {
-    hoverDismissed = false;
-    syncDeveloperCard();
-  });
-  brandCluster?.addEventListener("mouseleave", () => {
-    hoverDismissed = false;
-    syncDeveloperCard();
   });
   developerClose?.addEventListener("click", event => {
     event.stopPropagation();
     profilePinned = false;
-    hoverDismissed = true;
     syncDeveloperCard();
     developerStar?.focus();
   });
   document.querySelector(".developer-backdrop")?.addEventListener("click", () => {
     profilePinned = false;
-    hoverDismissed = true;
     syncDeveloperCard();
     developerStar?.focus();
   });
   document.addEventListener("click", event => {
     if (brandCluster && !brandCluster.contains(event.target)) {
       profilePinned = false;
-      hoverDismissed = true;
       syncDeveloperCard();
     }
   });
@@ -178,7 +165,6 @@
     }
     if (event.key === "Escape" && developerModal?.getAttribute("aria-hidden") === "false") {
       profilePinned = false;
-      hoverDismissed = true;
       syncDeveloperCard();
       developerStar?.focus();
     }
