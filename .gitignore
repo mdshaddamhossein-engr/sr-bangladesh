@@ -1,0 +1,8 @@
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dependency and build output (the current site has no build step)
+node_modules/
+dist/
