@@ -99,6 +99,24 @@
 }
 @media(prefers-reduced-motion:reduce){.developer-star::before{animation:none}}
 
+@media(max-width:900px){
+  .footer-rights{grid-column:1/-1;grid-row:2}
+  .footer-socials{display:flex;grid-column:1/-1;grid-row:3;margin:1px 0 2px;justify-content:flex-start}
+  .footer-credit{grid-row:4!important}
+}
+@media(max-width:520px){
+  .profile-contact-links{grid-template-columns:1fr;gap:7px}
+  .profile-portfolio-links{grid-template-columns:1fr;gap:7px}
+  .profile-contact-link.contact-portfolio{grid-column:auto}
+  .footer-socials{gap:6px}
+  .footer-socials a{width:30px;height:30px}
+}
+.developer-card{overflow:hidden}
+@media(max-width:680px){.developer-card-content{max-height:calc(86vh - 46px)}}
+.developer-avatar-ring{position:relative;isolation:isolate;display:block;flex:none;width:100px;height:100px;padding:4px;border-radius:50%;box-shadow:0 8px 24px #123d2220}.developer-avatar-ring::before{position:absolute;inset:0;z-index:0;content:"";border-radius:inherit;background:conic-gradient(from 0deg,#f2c56e,#ed5961,#2b9b69,#75c9bf,#f2c56e);animation:profile-ring-spin 5s linear infinite}.developer-avatar{position:relative;z-index:1;display:block;width:100%;height:100%;object-fit:cover;object-position:50% 44%;border:3px solid #fff;border-radius:50%;outline:none;box-shadow:none}.developer-avatar-ring{margin:1px}
+@media(max-width:680px){.developer-avatar-ring{width:80px;height:80px}}
+@media(prefers-reduced-motion:reduce){.developer-avatar-ring::before{animation:none}}
+
 /* Keep the pole foot aligned and let the cloth move like it is in the wind. */
 .flag-pole:before{top:-16px;height:calc(100% + 16px)}
 .pole-base{left:22px;transform:translateX(-50%)}
@@ -133,16 +151,33 @@
 .flag-pole:before{top:-16px;height:calc(100% + 16px)}
 .flag-cloth{height:204px;width:340px;background:none;box-shadow:none;display:block;overflow:visible;transform:none;animation:none}
 .flag-cloth:after{display:none}
-.flag-cloth svg{display:block;width:100%;height:100%;overflow:visible;filter:drop-shadow(0 12px 20px #002a1d38);transform-origin:left center;transform-box:fill-box;animation:flag-flight 8s ease-in-out infinite}
+.flag-cloth svg{display:block;width:100%;height:100%;overflow:visible;filter:drop-shadow(0 12px 20px #002a1d38);transform-origin:left center;transform-box:fill-box;animation:none}
 .flag-fabric{fill:url(#flag-green)}
 .flag-sun{fill:url(#flag-red)}
-@keyframes flag-flight{
-  0%,100%{transform:perspective(800px) rotateY(-1.5deg) rotateZ(-.25deg)}
-  25%{transform:perspective(800px) rotateY(1deg) rotateZ(.2deg)}
-  50%{transform:perspective(800px) rotateY(1.8deg) rotateZ(.3deg)}
-  75%{transform:perspective(800px) rotateY(-.8deg) rotateZ(-.2deg)}
-}
 @media(max-width:900px){.flag-pole{height:350px;transform:translate(0,12px) scale(.83)}}
 @media(max-width:680px){.flag-pole{height:350px;transform:translate(0,9px) scale(.72)}}
 @media(max-width:390px){.flag-pole{height:320px;transform:translate(0,8px) scale(.66)}}
 @media(prefers-reduced-motion:reduce){.flag-cloth animate{display:none}.flag-cloth svg{animation:none}}
+
+/* Keep each division card at its own height and give the mobile footer room to breathe. */
+.district-accordion{align-items:start}
+.district-accordion details{align-self:start}
+@media(max-width:900px){
+  footer .footer-inner{min-height:148px;box-sizing:border-box;align-content:start}
+  .footer-rights{grid-row:2}
+  .footer-socials{grid-row:3;flex-wrap:wrap}
+  .footer-credit{grid-row:4!important;max-width:100%;white-space:normal;line-height:1.55;text-align:center}
+}
+@media(max-width:680px){
+  footer{width:100%;padding:0}
+  footer .footer-inner{width:100%;height:132px;min-height:132px;padding:12px 22px 4px;box-sizing:border-box}
+  .footer-credit{padding-right:0;font-size:clamp(9px,2.5vw,10px)}
+  .back-to-top{right:12px;bottom:12px;width:42px;height:42px}
+  .back-to-top>span{font-size:16px}
+  .back-to-top small{font-size:7px}
+}
+@media(max-width:360px){
+  footer .footer-inner{height:140px;min-height:140px}
+  .footer-socials{gap:4px}
+  .footer-socials a{width:28px;height:28px}
+}

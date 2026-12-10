@@ -5,6 +5,7 @@
     profileDesignationLabel: ["পদবি", "Designation"], profileDesignation: ["Senior Software Engineer | AI & Robotics Engineer", "Senior Software Engineer | AI & Robotics Engineer"],
     profileCompanyLabel: ["প্রতিষ্ঠান", "Company"], profileExperienceLabel: ["অভিজ্ঞতা", "Experience"], profileExperience: ["৬+ বছর", "6+ Years"],
     profileExpertiseLabel: ["দক্ষতার ক্ষেত্র", "Expertise"],
+    profileContactLabel: ["যোগাযোগ ও প্রোফাইল", "Contact & profiles"], profileDeveloperPortfolio: ["ডেভেলপার পোর্টফোলিও", "Developer portfolio"], profileProfessionalPortfolio: ["প্রফেশনাল পোর্টফোলিও", "Professional portfolio"], profileCompanySite: ["প্রতিষ্ঠানের ওয়েবসাইট", "Company website"], profileEmail: ["ইমেইল", "Email"], profileWhatsApp: ["WhatsApp", "WhatsApp"],
     profileExpertise: ["JavaScript, TypeScript, React, Next.js, Angular, Node.js, Go (Golang), PHP (CodeIgniter 3 & 4), PostgreSQL, MySQL, MongoDB, REST API, GraphQL, Artificial Intelligence (AI), Machine Learning (ML), Deep Learning, Data Science, Generative AI, Large Language Models (LLMs), AI Agents, Robotics, Automation, Computer Vision, Natural Language Processing (NLP), Cloud Computing, DevOps, Blockchain, Flutter এবং Android Development।", "JavaScript, TypeScript, React, Next.js, Angular, Node.js, Go (Golang), PHP (CodeIgniter 3 & 4), PostgreSQL, MySQL, MongoDB, REST API, GraphQL, Artificial Intelligence (AI), Machine Learning (ML), Deep Learning, Data Science, Generative AI, Large Language Models (LLMs), AI Agents, Robotics, Automation, Computer Vision, Natural Language Processing (NLP), Cloud Computing, DevOps, Blockchain, Flutter, and Android Development."],
     navMap: ["মানচিত্র", "Map"], navAbout: ["পরিচিতি", "About"], navHeritage: ["ঐতিহ্য", "Heritage"], cta: ["দেশকে জানুন", "Explore the country"],
     heroEyebrow: ["দক্ষিণ এশিয়ার নদীমাতৃক দেশ", "A river country in South Asia"], heroTitle: ["আমার সোনার<br><em>বাংলাদেশ</em>", "My Golden<br><em>Bangladesh</em>"], heroIndex: ["BD <span>·</span> ১৯৭১", "BD <span>·</span> 1971"],
@@ -28,6 +29,7 @@
     adminTitle: ["প্রশাসনিক বিন্যাস", "Administrative divisions"], adminText: ["৮ বিভাগ · ৬৪ জেলা", "8 divisions · 64 districts"],
     mapNote: ["মানচিত্রে জেলা-সীমানা দেখানো হয়েছে; জেলার বাংলা নাম নিচের তালিকায় পাবেন। এটি জরিপ বা নেভিগেশনের জন্য নয়।", "The map shows district boundaries; use the list below for district names. It is not for surveying or navigation."],
     districtEyebrow: ["জেলা পরিচিতি", "District guide"], districtTitle: ["বিভাগ অনুযায়ী <em>৬৪ জেলা</em>", "<em>64 districts</em> by division"], districtIntro: ["বিভাগের নাম খুলে প্রতিটি জেলার তালিকা দেখুন।", "Open a division to see its district list."],
+    districtNamesLabel: ["জেলাসমূহ", "Districts"],
     districtsDhaka: ["ঢাকা · ফরিদপুর · গাজীপুর · গোপালগঞ্জ · কিশোরগঞ্জ · মাদারীপুর · মানিকগঞ্জ · মুন্সিগঞ্জ · নারায়ণগঞ্জ · নরসিংদী · রাজবাড়ী · শরীয়তপুর · টাঙ্গাইল", "Dhaka · Faridpur · Gazipur · Gopalganj · Kishoreganj · Madaripur · Manikganj · Munshiganj · Narayanganj · Narsingdi · Rajbari · Shariatpur · Tangail"],
     districtsChattogram: ["বান্দরবান · ব্রাহ্মণবাড়িয়া · চাঁদপুর · চট্টগ্রাম · কুমিল্লা · কক্সবাজার · ফেনী · খাগড়াছড়ি · লক্ষ্মীপুর · নোয়াখালী · রাঙামাটি", "Bandarban · Brahmanbaria · Chandpur · Chattogram · Cumilla · Cox’s Bazar · Feni · Khagrachhari · Lakshmipur · Noakhali · Rangamati"],
     districtsRajshahi: ["বগুড়া · চাঁপাইনবাবগঞ্জ · জয়পুরহাট · নওগাঁ · নাটোর · পাবনা · রাজশাহী · সিরাজগঞ্জ", "Bogura · Chapainawabganj · Joypurhat · Naogaon · Natore · Pabna · Rajshahi · Sirajganj"],
@@ -58,11 +60,12 @@
     closingEyebrow: ["লাল-সবুজের ভালোবাসা", "Love in red and green"], closingTitle: ["বাংলাদেশ—আমার<br><em>পরিচয়, আমার গর্ব।</em>", "Bangladesh—my<br><em>identity, my pride.</em>"],
     closingText: ["নদী থেকে সমুদ্র, ভাষা থেকে স্বাধীনতা—বাংলাদেশের গল্প বয়ে চলুক প্রজন্ম থেকে প্রজন্মে।", "From rivers to the sea, from language to freedom—may Bangladesh's story live on through generations."],
     backToTop: ["শুরুতে ফিরে যান", "Back to top"], backToTopShort: ["উপরে", "Top"], sources: ["তথ্যসূত্র: বাংলাদেশ জাতীয় তথ্য বাতায়ন · বাংলাদেশ সংবিধান · বাংলাদেশ পরিসংখ্যান ব্যুরো", "Sources: Bangladesh National Portal · Constitution of Bangladesh · Bangladesh Bureau of Statistics"],
-    footerTagline: ["বাংলাদেশকে জানার ছোট্ট একটি ডিজিটাল আয়োজন", "A small digital guide to Bangladesh"]
+    footerRights: ["সর্বস্বত্ব সংরক্ষিত", "All rights reserved"]
   };
 
   const languageButtons = [...document.querySelectorAll("[data-language]")];
   const localDigits = value => value.replace(/\d/g, digit => "০১২৩৪৫৬৭৮৯"[digit]);
+  document.querySelectorAll(".current-year").forEach(element => { element.textContent = String(new Date().getFullYear()); });
 
   function setLanguage(language) {
     const selected = language === "en" ? "en" : "bn";

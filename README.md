@@ -1,13 +1,14 @@
-# My Bangladesh — SR StarSoft
+# SR Bangladesh - SR StarSoft
 
-**My Bangladesh** is a bilingual Bengali and English guide to Bangladesh. It presents the country's flag, districts and divisions, national identity, history, nature and culture in a responsive single-page website.
+**SR Bangladesh** is a bilingual Bengali and English guide to Bangladesh. The website presents the country's flag, districts and divisions, national identity, history, nature and culture in a responsive single-page experience. Its on-page title is **My Bangladesh / আমার বাংলাদেশ**.
 
 বাংলাদেশের পতাকা, মানচিত্র, ইতিহাস, প্রকৃতি ও সংস্কৃতি নিয়ে তৈরি একটি বাংলা–English ওয়েবসাইট। Header-এর language switch দিয়ে দুই ভাষার মধ্যে বদলানো যায়।
 
 ## Project structure
 
 ```text
-sr_bangladesh.html                       Main page
+index.html                               Default entry page
+sr_bangladesh.html                       Alternate entry page with the same content
 assets/
   css/
     variables.css                        Shared colours and typography
@@ -22,8 +23,8 @@ assets/
     pohela-boishakh-girls.jpg            Pohela Boishakh photograph
     sundarbans-boat.jpg                  Sundarbans photograph
     sr.JPG                               Developer profile photo
-    pohela-boishakh.jpg                  Older photo retained in the image folder
     sr.me.jpg                            Alternate profile photo retained in the image folder
+    sr/                                  Additional supplied profile and flag images
   icons/
     favicon.svg                          Bangladesh flag favicon
 README.md                                Project notes and source credits
@@ -32,20 +33,20 @@ README.md                                Project notes and source credits
 
 ## Run locally
 
-Open `sr_bangladesh.html` in a modern browser. The site has no build step, package installation or framework dependency. Google Fonts load when the browser is online; system fonts are used as a fallback. The festival, Shapla and Sundarbans photos and the map are stored locally, so they do not need a remote image request.
+Open `index.html` or `sr_bangladesh.html` in a modern browser. Both files provide the same page. The site has no build step, package installation or framework dependency. Google Fonts load when the browser is online; system fonts are used as a fallback. The festival, Shapla and Sundarbans photos and the map are stored locally, so they do not need a remote image request.
 
 The language switch remembers the selected language in browser storage when available. Storage errors are handled, so the page still works when opened directly as a local file.
 
 ## Features
 
 - Bengali and English content, including navigation, map labels, district details, image text and developer profile.
-- A CSS-rendered Bangladesh flag in the hero. Its cloth waves in the wind, and the pole reaches the aligned base.
+- An SVG Bangladesh flag in the hero with a single wave that travels from the pole to the free edge before repeating, while keeping the flag's overall width and height fixed. The pole reaches the aligned base.
 - A responsive header with a circular developer profile button and animated colour ring. Click it to open the profile modal; close the modal with its close button, the backdrop or Escape.
-- A profile modal with the developer's photo, name, English job title, company, experience and expertise.
+- A profile modal with the developer's photo, role, company, experience, expertise, contact details, side-by-side developer and professional portfolio links, social profiles and the SR StarSoft website. The modal uses a slim right-aligned scrollbar and red-green gradient contact buttons.
 - A facts strip, country overview and national identity section.
-- A locally stored administrative map, division legend and all 64 districts grouped in eight expandable division lists.
+- A locally stored administrative map, division legend and all 64 districts grouped in eight expandable division lists. Each accordion labels its district list in Bengali and English.
 - A nature and heritage section with photographs of the Sundarbans, Pohela Boishakh and the national flower Shapla.
-- Sticky navigation, a back-to-top control and a footer credit to SR StarSoft.
+- Sticky navigation, a back-to-top control and a footer with localized all-rights-reserved text and the current year, icon links to developer contact and portfolio profiles, and a company credit linked to SR StarSoft.
 - Responsive layouts for desktop, tablet and mobile. Navigation links collapse below 900px; the call-to-action hides below 680px. The footer stacks its content on narrow screens.
 - Semantic page landmarks, descriptive image alternatives, visible keyboard focus, Escape and backdrop handling for the modal, and reduced-motion support.
 
@@ -57,6 +58,17 @@ The language switch remembers the selected language in browser storage when avai
 4. **About Bangladesh:** National identity, geography, people and country details.
 5. **Nature and heritage:** The Sundarbans, Pohela Boishakh and national symbols.
 6. **Closing and footer:** Return-to-top link, source note and SR StarSoft credit.
+
+## Developer links
+
+- [Email](mailto:mdshaddamhossein.engr@gmail.com)
+- [WhatsApp](https://wa.me/8801744882708)
+- [Developer portfolio](https://sr-developer.onrender.com/)
+- [Professional portfolio](https://sr-professional.onrender.com/)
+- [SR StarSoft](https://srstarsoft.onrender.com/)
+- [GitHub](https://github.com/mdshaddamhossein-engr)
+- [LinkedIn](https://www.linkedin.com/in/mdshaddamhossein-engr/)
+- [Facebook](https://www.facebook.com/srsaddamkhanbd)
 
 ## Photo credits and licences
 
