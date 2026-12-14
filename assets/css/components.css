@@ -17,7 +17,7 @@
 .developer-facts dd{margin:0;font-size:11px;line-height:1.55;color:#536158}
 .profile-expertise{padding-top:12px}
 .profile-expertise h3{margin:0 0 6px;color:var(--deep);font-size:12px}
-.profile-expertise p{margin:0;color:#617067;font-size:10px;line-height:1.75;overflow-wrap:anywhere}
+.profile-expertise-list{display:grid;gap:6px}.profile-expertise-row{display:grid;grid-template-columns:112px minmax(0,1fr);gap:10px;align-items:start;margin:0;padding:7px 9px;border:1px solid #e9eee8;border-radius:8px;background:#fbfcfa}.profile-expertise-row strong{color:var(--deep);font-size:10px;line-height:1.6}.profile-expertise-row span{color:#617067;font-size:10px;line-height:1.6;overflow-wrap:anywhere}
 .top-actions{display:flex;align-items:center;gap:22px}
 .language-switch{height:34px;padding:3px;display:flex;align-items:center;gap:3px;border:1px solid #e5ebe5;border-radius:20px;background:#f8faf7}
 .language-switch button{height:26px;min-width:38px;padding:0 9px;border:0;border-radius:14px;background:transparent;color:#64736a;font:600 11px var(--sans);cursor:pointer}
@@ -39,7 +39,7 @@ html[lang="en"] body{font-family:Arial,Helvetica,sans-serif}
 .division-color{width:10px;height:10px;border-radius:3px;background:#dbe9de;border:1px solid #fff;box-shadow:0 0 0 1px #8fae98;flex:none}
 .division-color.rangpur{background:#14864f;box-shadow:0 0 0 1px #075c3b}
 .map-credit{font-size:9px;color:#7d897f;margin:9px 0 0;align-self:flex-end}
-.map-credit a{color:var(--green);text-decoration:underline;text-underline-offset:2px}
+.map-credit a{color:var(--green);text-decoration:none}
 .map-aside{min-height:100%;justify-content:flex-start}
 .map-note{margin-top:13px}
 .districts-panel{margin-top:26px;padding:27px 30px 30px;background:#fff;border:1px solid var(--line);box-shadow:0 12px 34px #17392108}

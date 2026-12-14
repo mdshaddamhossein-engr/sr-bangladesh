@@ -62,7 +62,7 @@
 .developer-facts dt,.developer-facts dd{font-size:12px}
 .profile-expertise{padding-top:16px}
 .profile-expertise h3{font-size:13px;margin-bottom:7px}
-.profile-expertise p{font-size:11px;line-height:1.8}
+.profile-expertise-row{grid-template-columns:104px minmax(0,1fr);gap:8px}.profile-expertise-row strong,.profile-expertise-row span{font-size:10px}
 
 @media(max-width:680px){
   .brand-cluster{padding-right:28px}
