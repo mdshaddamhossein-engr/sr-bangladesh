@@ -157,6 +157,19 @@
     }
   });
   document.addEventListener("keydown", event => {
+    const preview = document.querySelector(".image-preview");
+    const previewClose = document.querySelector(".image-preview-close");
+    if (preview?.getAttribute("aria-hidden") === "false") {
+      if (event.key === "Escape") {
+        closeImagePreview();
+        return;
+      }
+      if (event.key === "Tab") {
+        event.preventDefault();
+        previewClose?.focus();
+        return;
+      }
+    }
     if (event.key === "Tab" && profilePinned) {
       event.preventDefault();
       developerClose?.focus();
@@ -168,4 +181,44 @@
       developerStar?.focus();
     }
   });
+
+  const imagePreview = document.querySelector(".image-preview");
+  const imagePreviewImage = document.querySelector(".image-preview-image");
+  const imagePreviewCaption = document.querySelector(".image-preview-caption");
+  const imagePreviewClose = document.querySelector(".image-preview-close");
+  let previewTrigger;
+  function closeImagePreview() {
+    if (!imagePreview || !imagePreviewImage || !imagePreviewCaption) return;
+    imagePreview.classList.remove("is-open");
+    imagePreview.setAttribute("aria-hidden", "true");
+    imagePreviewImage.removeAttribute("src");
+    imagePreviewImage.alt = "";
+    imagePreviewCaption.textContent = "";
+    previewTrigger?.setAttribute("aria-expanded", "false");
+    previewTrigger?.focus();
+    previewTrigger = undefined;
+  }
+  function openImagePreview(image) {
+    if (!imagePreview || !imagePreviewImage || !imagePreviewCaption) return;
+    previewTrigger = image;
+    imagePreviewImage.src = image.currentSrc || image.src;
+    imagePreviewImage.alt = image.alt;
+    imagePreviewCaption.textContent = image.alt;
+    imagePreview.classList.add("is-open");
+    imagePreview.setAttribute("aria-hidden", "false");
+    image.setAttribute("aria-expanded", "true");
+    imagePreviewClose?.focus();
+  }
+  document.querySelectorAll(".heritage-art > img").forEach(image => {
+    image.setAttribute("aria-expanded", "false");
+    image.addEventListener("click", () => openImagePreview(image));
+    image.addEventListener("keydown", event => {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        openImagePreview(image);
+      }
+    });
+  });
+  imagePreviewClose?.addEventListener("click", closeImagePreview);
+  imagePreview?.querySelector(".image-preview-backdrop")?.addEventListener("click", closeImagePreview);
 })();
