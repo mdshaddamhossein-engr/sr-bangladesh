@@ -19,9 +19,9 @@ assets/
     site.js                              Language switch and page interactions
   images/
     bangladesh-administrative-map.svg    District and division map
-    bangladesh-national-flower.jpg       Shapla (water lily) photograph
+    shapla-flower.png                    Supplied Shapla photograph
     pohela-boishakh-girls.jpg            Pohela Boishakh photograph
-    sundarbans-boat.jpg                  Sundarbans photograph
+    sundarban-tiger.png                  Supplied Sundarbans tiger photograph
     sr.JPG                               Developer profile photo
     sr.me.jpg                            Alternate profile photo retained in the image folder
     sr/                                  Additional supplied profile and flag images
@@ -33,7 +33,7 @@ README.md                                Project notes and source credits
 
 ## Run locally
 
-Open `index.html` or `sr_bangladesh.html` in a modern browser. Both files provide the same page. The site has no build step, package installation or framework dependency. Google Fonts load when the browser is online; system fonts are used as a fallback. The festival, Shapla and Sundarbans photos and the map are stored locally, so they do not need a remote image request.
+Open `index.html` or `sr_bangladesh.html` in a modern browser. Both files provide the same page. The site has no build step, package installation or framework dependency. Google Fonts load when the browser is online; system fonts are used as a fallback. The festival, tiger and Shapla photos and map are stored locally.
 
 The language switch remembers the selected language in browser storage when available. Storage errors are handled, so the page still works when opened directly as a local file.
 
@@ -65,7 +65,7 @@ The language switch remembers the selected language in browser storage when avai
 - [WhatsApp](https://wa.me/8801744882708)
 - [Developer portfolio](https://sr-developer.onrender.com/)
 - [Professional portfolio](https://sr-professional.onrender.com/)
-- [SR StarSoft](https://srstarsoft.onrender.com/)
+- [SR StarSoft](https://srstarsoft-9cfe.onrender.com/)
 - [GitHub](https://github.com/mdshaddamhossein-engr)
 - [LinkedIn](https://www.linkedin.com/in/mdshaddamhossein-engr/)
 - [Facebook](https://www.facebook.com/srsaddamkhanbd)
@@ -73,8 +73,8 @@ The language switch remembers the selected language in browser storage when avai
 ## Photo credits and licences
 
 - **Pohela Boishakh:** Photo by [Tanha Tamanna Syed on Pexels](https://www.pexels.com/photo/young-girl-celebrating-pohela-boishakh-in-dhaka-37124065/). Used under the [Pexels licence](https://www.pexels.com/license/). Local file: `assets/images/pohela-boishakh-girls.jpg`.
-- **Shapla (water lily):** Photo by [Ernie Santiago on Pexels](https://www.pexels.com/photo/white-flower-on-water-5843598/). Used under the [Pexels licence](https://www.pexels.com/license/). Local file: `assets/images/bangladesh-national-flower.jpg`.
-- **Sundarbans:** “Boat, trees and water in Sundarbans.jpg” by bri vos, via Wikimedia Commons, under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). [Source file](https://commons.wikimedia.org/wiki/File:Boat,_trees_and_water_in_Sundarbans.jpg). Local file: `assets/images/sundarbans-boat.jpg`.
+- **Shapla (water lily):** Supplied photograph. Local file: `assets/images/shapla-flower.png`.
+- **Sundarbans:** Supplied photograph. Local file: `assets/images/sundarban-tiger.png`.
 - **Administrative map:** “Bangladesh District Map Fixed.svg” by Zibonnn, via Wikimedia Commons, under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Source file](https://commons.wikimedia.org/wiki/File:Bangladesh_District_Map_Fixed.svg). Local file: `assets/images/bangladesh-administrative-map.svg`.
 - **Developer profile photo:** Supplied for use in this project. Local file: `assets/images/sr.JPG`.
 
