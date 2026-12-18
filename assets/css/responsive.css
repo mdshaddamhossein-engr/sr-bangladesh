@@ -68,10 +68,18 @@
   .brand-cluster{padding-right:28px}
   .developer-star{top:-9px;width:28px;height:28px}
   .developer-card{padding:23px 21px 20px;border-radius:17px}
-  .developer-profile-top{gap:14px;padding-right:40px}
+  .developer-profile-top{min-width:0;gap:12px;padding-right:36px}
+  .developer-card-heading{min-width:0;flex:1}
+  .developer-card-heading h2{width:100%;max-width:100%;font-size:clamp(13px,3.7vw,16px);letter-spacing:0;line-height:1.25;white-space:normal;overflow-wrap:normal;overflow:visible;text-align:left}
   .developer-avatar{width:72px;height:72px}
-  .developer-card-heading h2{font-size:20px}
   .developer-facts>div{grid-template-columns:88px minmax(0,1fr);gap:10px}
+}
+
+@media(max-width:390px){
+  .developer-card{width:calc(100vw - 24px);padding-inline:16px}
+  .developer-profile-top{gap:10px;padding-right:34px}
+  .developer-avatar-ring{width:68px;height:68px}
+  .developer-card-heading h2{font-size:12px;letter-spacing:-.01em;line-height:1.35}
 }
 
 /* Put the developer profile beside the language controls. */
