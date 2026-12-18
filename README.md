@@ -45,7 +45,9 @@ The language switch remembers the selected language in browser storage when avai
 - A profile modal with the developer's photo, role, company, experience and contact details. Expertise is grouped into four concise rows: programming languages; AI and data; web and backend; and databases and cloud. Python leads the programming row; Go and PHP appear in both programming languages and backend skills; CodeIgniter 3/4 is listed with the backend frameworks, and Go follows NestJS in the backend sequence. Database skills include MySQL, PostgreSQL, SQLite and Oracle. The modal also includes side-by-side developer and professional portfolio links, social profiles and the SR StarSoft website.
 - A facts strip, country overview and national identity section.
 - A locally stored administrative map and division legend, followed by all 64 districts in eight expandable division lists. Divisions appear in this order: Dhaka, Rangpur, Rajshahi, Khulna, Barishal, Chattogram, Sylhet and Mymensingh. Each accordion labels its district list in Bengali and English.
+- A visual `sr-bangladesh-love.jpeg` map showcase beneath the administrative map. The image is paired with a clean white information panel displaying the national anthem, with a warm gold accent and the lyricist name. The bilingual general-knowledge section covers liberation history, national symbols, the flag and its designers, constitution, geography, literature, the seven Bir Sreshtho, major locations and key first facts.
 - A nature and heritage section with photographs of the Sundarbans, Pohela Boishakh and the national flower Shapla.
+- Heritage photographs include a glassy “View large” zoom hint on hover and touch layouts, opening in an existing full-screen blurred image preview.
 - Sticky navigation, a back-to-top control and a footer with localized all-rights-reserved text and the current year, icon links to developer contact and portfolio profiles, and a company credit linked to SR StarSoft.
 - Responsive layouts for desktop, tablet and mobile. Navigation links collapse below 900px; the call-to-action hides below 680px. The footer stacks its content on narrow screens.
 - Semantic page landmarks, descriptive image alternatives, visible keyboard focus, Escape and backdrop handling for the modal, and reduced-motion support.
@@ -54,10 +56,11 @@ The language switch remembers the selected language in browser storage when avai
 
 1. **Hero:** Bangladesh flag, introduction and links to the guide.
 2. **At a glance:** Area, capital, divisions, districts and population information.
-3. **Map:** Division-coloured map and expandable district lists.
+3. **Map:** Division-coloured map, expandable district lists and a Bangladesh love showcase.
 4. **About Bangladesh:** National identity, geography, people and country details.
-5. **Nature and heritage:** The Sundarbans, Pohela Boishakh and national symbols.
-6. **Closing and footer:** Return-to-top link, source note and SR StarSoft credit.
+5. **General knowledge:** Nine revision cards covering history, national symbols, constitution, geography, culture, key dates, flag creators, seven Bir Sreshtho and first/key facts.
+6. **Nature and heritage:** The Sundarbans, Pohela Boishakh and national symbols.
+7. **Closing and footer:** Return-to-top link, source note and SR StarSoft credit.
 
 ## Developer links
 
