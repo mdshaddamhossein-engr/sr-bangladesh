@@ -22,8 +22,10 @@ assets/
     shapla-flower.png                    Supplied Shapla photograph
     pohela-boishakh-girls.jpg            Pohela Boishakh photograph
     sundarban-tiger.png                  Supplied Sundarbans tiger photograph
-    sr.JPG                               Developer profile photo
-    sr.me.jpg                            Alternate profile photo retained in the image folder
+    sr-me.png                            Developer profile photo
+    sr-me-02.png                         Alternate developer photo
+    sr-formal.png                        Formal developer photo
+    sr-formal-02.png                     Alternate formal developer photo
     sr/                                  Additional supplied profile and flag images
   icons/
     favicon.svg                          Bangladesh flag favicon
@@ -79,7 +81,8 @@ The language switch remembers the selected language in browser storage when avai
 - **Shapla (water lily):** Supplied photograph. Local file: `assets/images/shapla-flower.png`.
 - **Sundarbans:** Supplied photograph. Local file: `assets/images/sundarban-tiger.png`.
 - **Administrative map:** “Bangladesh District Map Fixed.svg” by Zibonnn, via Wikimedia Commons, under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Source file](https://commons.wikimedia.org/wiki/File:Bangladesh_District_Map_Fixed.svg). Local file: `assets/images/bangladesh-administrative-map.svg`.
-- **Developer profile photo:** Supplied for use in this project. Local file: `assets/images/sr.JPG`.
+- **Developer profile photo:** Supplied for use in this project. Local file: `assets/images/sr-me.png`.
+- **Bangladesh love artwork:** Supplied visual used beside the national anthem. Local file: `assets/images/sr/sr-bangladesh-love.jpeg`.
 
 ## Information sources
 
