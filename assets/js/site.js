@@ -57,9 +57,19 @@
     newYear: ["শুভ<br>নববর্ষ", "Happy<br>New Year"], cultureLabel: ["সংস্কৃতি", "Culture"], cultureTitle: ["উৎসব ও লোকজ ঐতিহ্য", "Festivals & folk traditions"], cultureText: ["পহেলা বৈশাখ, নবান্ন, বাউলগান, জামদানি ও নকশিকাঁথা—বাংলার সৃজনশীলতা প্রজন্ম থেকে প্রজন্মে বয়ে চলে।", "Pohela Boishakh, Nabanna, Baul songs, Jamdani and Nakshi Kantha carry Bengali creativity from one generation to the next."],
     symbolsLabel: ["জাতীয় প্রতীক", "National symbols"], symbolsTitle: ["আমাদের আপন চিহ্ন", "Symbols close to home"], symbolsText: ["জাতীয় ফুল শাপলা, জাতীয় ফল কাঁঠাল, জাতীয় মাছ ইলিশ, জাতীয় পাখি দোয়েল—প্রকৃতির সঙ্গে আমাদের গভীর বন্ধন।", "The water lily, jackfruit, hilsa and magpie robin are national symbols that reflect a close bond with nature."], shaplaPhotoCredit: ["বাংলাদেশের জাতীয় ফুল শাপলা", "Shapla, Bangladesh's national flower"],
     closingEyebrow: ["লাল-সবুজের ভালোবাসা", "Love in red and green"], closingTitle: ["বাংলাদেশ—আমার<br><em>পরিচয়, আমার গর্ব।</em>", "Bangladesh—my<br><em>identity, my pride.</em>"],
+    previewHint: ["<span aria-hidden=\"true\">⛶</span> বড় দেখুন", "<span aria-hidden=\"true\">⛶</span> View larger"],
+    martyrsEyebrow: ["মুক্তিযুদ্ধের স্মরণে", "In memory of the Liberation War"], martyrsTitle: ["জাতীয় স্মৃতিসৌধ <em>সৃজনের ইতিহাস</em>", "National Martyrs' Monument <em>and its history</em>"],
+    martyrsText: ["সাভারের এই স্মৃতিসৌধ বাংলাদেশের স্বাধীনতা সংগ্রামের এক জীবন্ত ইতিহাস। স্থপতি সৈয়দ মাইনুল হোসেনের নকশায় সাতটি উল্লম্ব স্তম্ভ ১৯৫২ সালের ভাষা আন্দোলন থেকে ১৯৭১ সালের মহান মুক্তিযুদ্ধ—সাতটি গুরুত্বপূর্ণ অধ্যায়কে স্মরণ করায়।", "At Savar, this monument is a living history of Bangladesh's independence struggle. Architect Syed Mainul Hossain's seven upward structures commemorate seven key chapters, from the 1952 Language Movement to the 1971 Liberation War."],
+    martyrs1952: ["ভাষা আন্দোলন", "Language Movement"],
+    martyrs1954: ["যুক্তফ্রন্ট বিজয়", "United Front victory"],
+    martyrs1966: ["ছয় দফা আন্দোলন", "Six-Point Movement"],
+    martyrs1969: ["গণঅভ্যুত্থান", "Mass uprising"],
+    martyrs1970: ["নির্বাচনী বিজয়", "Election victory"],
+    martyrs1971: ["মহান মুক্তিযুদ্ধ", "Liberation War"],
+    martyrsToday: ["বিজয় ও স্বাধীনতা", "Victory and independence"],
     closingText: ["নদী থেকে সমুদ্র, ভাষা থেকে স্বাধীনতা—বাংলাদেশের গল্প বয়ে চলুক প্রজন্ম থেকে প্রজন্মে।", "From rivers to the sea, from language to freedom—may Bangladesh's story live on through generations."],
     loveEyebrow: ["বাংলাদেশের মানচিত্র", "Map of Bangladesh"], loveTitle: ["সবুজে-লালেই গড়া আমার বাংলাদেশ", "My Bangladesh in green and red"], loveText: ["পদ্মা ও মেঘনা থেকে সুন্দরবন ও কক্সবাজার—নদী, পাহাড়, সমুদ্র আর মানুষের গল্পে সমৃদ্ধ এই দেশ।", "From the Padma and Meghna to the Sundarbans and Cox's Bazar—rivers, hills, sea and people enrich this country."],
-    anthemEyebrow: ["জাতীয় সংগীত", "National anthem"], anthemTitle: ["আমার সোনার বাংলা", "Amar Sonar Bangla"], anthemLines: ["আমার সোনার বাংলা।<br>আমি তোমায় ভালোবাসি।<br>চিরদিন তোমার আকাশ, তোমার বাতাস,<br>আমার প্রাণে বাজায় বাঁশি।<br>ও মা, ফাগুনে তোর আমের বনে ঘ্রাণে পাগল করে—<br>মরি হায়, হায় রে—<br>ও মা, অঘ্রাণে তোর ভরা ক্ষেতে আমি কী দেখেছি মধুর হাসি।<br>কী শোভা, কী ছায়া গো, কী স্নেহ, কী মায়া গো—<br>কী আঁচল বিছায়েছ বটের মূলে, নদীর কুলে কুলে।", "My golden Bengal.<br>I love you.<br>Your sky and your breeze<br>play the flute within my life.<br>The mango blossoms in spring drive me mad with fragrance.<br>Alas, alas!<br>In autumn, I have seen the sweet smile in your harvest fields.<br>What beauty and shadow, what affection and tenderness—<br>What a garment you spread beneath the banyan roots and along river banks."], anthemAuthor: ["গীতিকার: রবীন্দ্রনাথ ঠাকুর", "Lyricist: Rabindranath Tagore"],
+    anthemEyebrow: ["জাতীয় সংগীত", "National anthem"], anthemTitle: ["আমার সোনার বাংলা", "Amar Sonar Bangla"], anthemLines: ["আমার সোনার বাংলা, আমি তোমায় ভালোবাসি।<br>চিরদিন তোমার আকাশ, তোমার বাতাস, আমার প্রাণে বাজায় বাঁশি।<br><br>ও মা, ফাগুনে তোর আমের বনে ঘ্রাণে পাগল করে,<br>মরি হায়, হায় রে—<br>ও মা, অঘ্রাণে তোর ভরা ক্ষেতে আমি কী দেখেছি মধুর হাসি।<br><br>কী শোভা, কী ছায়া গো, কী স্নেহ, কী মায়া গো—<br>কী আঁচল বিছায়েছ বটের মূলে, নদীর কুলে কুলে।<br><br>মা, তোর মুখের বাণী আমার কানে লাগে অমৃতসমান।", "My golden Bengal, I love you.<br>Your sky and breeze play the flute within my life forever.<br><br>O mother, the fragrance of mango blossoms in spring drives me mad—<br>Alas, alas!<br>In autumn, I see the sweet smile in your harvest fields.<br><br>What beauty and shadow, what affection and tenderness—<br>What a garment you spread beneath banyan roots and along river banks.<br><br>Mother, your words are as sweet as nectar to my ears."], anthemAuthor: ["গীতিকার: রবীন্দ্রনাথ ঠাকুর", "Lyricist: Rabindranath Tagore"],
     knowledgeEyebrow: ["দ্রুত মনে রাখুন", "Quick revision"], knowledgeTitle: ["বাংলাদেশ <em>সাধারণ জ্ঞান</em>", "Bangladesh <em>general knowledge</em>"], knowledgeIntro: ["ইতিহাস, জাতীয় প্রতীক, ভৌগোলিক পরিচিতি ও গুরুত্বপূর্ণ তথ্য এক নজরে।", "History, national symbols, geography and key facts at a glance."],
     knowledgeLiberationTitle: ["মুক্তিযুদ্ধ ও স্বাধীনতা", "Liberation war & independence"], independenceLabel: ["স্বাধীনতা", "Independence"], independenceValue: ["২৬ মার্চ ১৯৭১", "26 March 1971"], victoryLabel: ["বিজয় দিবস", "Victory Day"], victoryValue: ["১৬ ডিসেম্বর ১৯৭১", "16 December 1971"], sectorLabel: ["মুক্তিযুদ্ধের সেক্টর", "War sectors"], sectorValue: ["১১টি", "11"], commanderLabel: ["সর্বাধিনায়ক", "Commander-in-chief"], commanderValue: ["জেনারেল এম. এ. জি. ওসমানী", "General M. A. G. Osmani"],
     knowledgeNationalTitle: ["জাতীয় প্রতীক ও পরিচয়", "National symbols"], anthemLabel: ["জাতীয় সংগীত", "National anthem"], anthemValue: ["আমার সোনার বাংলা", "Amar Sonar Bangla"], flowerLabel: ["জাতীয় ফুল", "National flower"], flowerValue: ["শাপলা", "Water lily"], fruitLabel: ["জাতীয় ফল", "National fruit"], fruitValue: ["কাঁঠাল", "Jackfruit"], fishAnimalLabel: ["জাতীয় মাছ ও পশু", "National fish & animal"], fishAnimalValue: ["ইলিশ · রয়েল বেঙ্গল টাইগার", "Hilsa · Royal Bengal tiger"],
@@ -82,7 +92,7 @@
   function setLanguage(language) {
     const selected = language === "en" ? "en" : "bn";
     document.documentElement.lang = selected;
-    document.title = selected === "en" ? "My Bangladesh | SR StarSoft" : "আমার বাংলাদেশ | SR StarSoft";
+    document.title = selected === "en" ? "My Bangladesh" : "আমার বাংলাদেশ";
     const description = document.querySelector('meta[name="description"]');
     description.content = selected === "en"
       ? "Explore Bangladesh's flag, district map, history, nature and culture in this bilingual guide."
@@ -208,7 +218,7 @@
     imagePreviewImage.alt = "";
     imagePreviewCaption.textContent = "";
     previewTrigger?.setAttribute("aria-expanded", "false");
-    previewTrigger?.focus();
+    previewTrigger?.focus({ preventScroll: true });
     previewTrigger = undefined;
   }
   function openImagePreview(image) {
@@ -222,7 +232,7 @@
     image.setAttribute("aria-expanded", "true");
     imagePreviewClose?.focus();
   }
-  document.querySelectorAll(".heritage-art > img").forEach(image => {
+  document.querySelectorAll(".heritage-art > img, .bd-map-image, .martyrs-art > img, .bangladesh-love-showcase > img").forEach(image => {
     image.setAttribute("aria-expanded", "false");
     image.addEventListener("click", () => openImagePreview(image));
     image.addEventListener("keydown", event => {

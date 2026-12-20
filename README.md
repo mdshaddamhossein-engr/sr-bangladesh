@@ -1,4 +1,4 @@
-# SR Bangladesh - SR StarSoft
+# SR Bangladesh
 
 **SR Bangladesh** is a bilingual Bengali and English guide to Bangladesh. The website presents the country's flag, districts and divisions, national identity, history, nature and culture in a responsive single-page experience. Its on-page title is **My Bangladesh / আমার বাংলাদেশ**.
 
@@ -23,10 +23,12 @@ assets/
     pohela-boishakh-girls.jpg            Pohela Boishakh photograph
     sundarban-tiger.png                  Supplied Sundarbans tiger photograph
     sr-me.png                            Developer profile photo
-    sr-me-02.png                         Alternate developer photo
+    sr-me-two.png                        Alternate developer photo
     sr-formal.png                        Formal developer photo
-    sr-formal-02.png                     Alternate formal developer photo
+    sr-formal-two.png                    Alternate formal developer photo
     sr/                                  Additional supplied profile and flag images
+    national-martyrs-monument.jpg        Savar National Martyrs' Monument
+    sr-bangladesh-love.jpeg              Bangladesh love artwork
   icons/
     favicon.svg                          Bangladesh flag favicon
 README.md                                Project notes and source credits
@@ -50,7 +52,8 @@ The language switch remembers the selected language in browser storage when avai
 - A locally stored administrative map and division legend, followed by all 64 districts in eight expandable division lists. Divisions appear in this order: Dhaka, Rangpur, Rajshahi, Khulna, Barishal, Chattogram, Sylhet and Mymensingh. Each accordion labels its district list in Bengali and English.
 - A visual `sr-bangladesh-love.jpeg` map showcase beneath the administrative map. The image is paired with a clean white information panel displaying the national anthem, with a warm gold accent and the lyricist name. The bilingual general-knowledge section covers liberation history, national symbols, the flag and its designers, constitution, geography, literature, the seven Bir Sreshtho, major locations and key first facts.
 - A nature and heritage section with photographs of the Sundarbans, Pohela Boishakh and the national flower Shapla.
-- Heritage photographs include a glassy “View large” zoom hint on hover and touch layouts, opening in an existing full-screen blurred image preview.
+- Heritage photographs and the administrative map include the same compact glassy “বড় দেখুন” / “View large” hint. The Bangladesh love and National Martyrs' Monument sections use the same preview control. Touch and mobile layouts keep the control visible at a consistent size and open the existing full-screen blurred image preview.
+- The National Martyrs' Monument section presents the seven pillars alongside the freedom movement timeline from 1952 through 1971.
 - Sticky navigation, a back-to-top control and a footer with localized all-rights-reserved text and the current year, icon links to developer contact and portfolio profiles, and a company credit linked to SR StarSoft.
 - Responsive layouts for desktop, tablet and mobile. Navigation links collapse below 900px; the call-to-action hides below 680px. The footer stacks its content on narrow screens.
 - Semantic page landmarks, descriptive image alternatives, visible keyboard focus, Escape and backdrop handling for the modal, and reduced-motion support.
@@ -63,7 +66,8 @@ The language switch remembers the selected language in browser storage when avai
 4. **About Bangladesh:** National identity, geography, people and country details.
 5. **General knowledge:** Nine revision cards covering history, national symbols, constitution, geography, culture, key dates, flag creators, seven Bir Sreshtho and first/key facts.
 6. **Nature and heritage:** The Sundarbans, Pohela Boishakh and national symbols.
-7. **Closing and footer:** Return-to-top link, source note and SR StarSoft credit.
+7. **National Martyrs' Monument:** A colorful monument photograph and the seven-chapter independence timeline.
+8. **Closing and footer:** Return-to-top link, source note and SR StarSoft credit.
 
 ## Developer links
 
@@ -83,7 +87,8 @@ The language switch remembers the selected language in browser storage when avai
 - **Sundarbans:** Supplied photograph. Local file: `assets/images/sundarban-tiger.png`.
 - **Administrative map:** “Bangladesh District Map Fixed.svg” by Zibonnn, via Wikimedia Commons, under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Source file](https://commons.wikimedia.org/wiki/File:Bangladesh_District_Map_Fixed.svg). Local file: `assets/images/bangladesh-administrative-map.svg`.
 - **Developer profile photo:** Supplied for use in this project. Local file: `assets/images/sr-me.png`.
-- **Bangladesh love artwork:** Supplied visual used beside the national anthem. Local file: `assets/images/sr/sr-bangladesh-love.jpeg`.
+- **Bangladesh love artwork:** Supplied visual used beside the national anthem. Local file: `assets/images/sr-bangladesh-love.jpeg`.
+- **National Martyrs' Monument:** Supplied Savar monument photograph with the independence timeline. Local file: `assets/images/national-martyrs-monument.jpg`.
 
 ## Information sources
 
